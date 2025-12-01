@@ -1,0 +1,18 @@
+[
+    {
+        "description": "поспать",
+        "completed": true
+    },
+    {
+        "description": "поесть",
+        "completed": true
+    },
+    {
+        "description": "потренить",
+        "completed": true
+    },
+    {
+        "description": "посмотреть фильм",
+        "completed": false
+    }
+]
