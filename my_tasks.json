@@ -1,0 +1,26 @@
+[
+    {
+        "description": "Дочитать дневник Лоры Палмер",
+        "completed": false
+    },
+    {
+        "description": "Поиграть в Ведьмака",
+        "completed": false
+    },
+    {
+        "description": "Досмотреть ОСД (и нет, это не название болезни =))",
+        "completed": false
+    },
+    {
+        "description": "Сходить за продуктами для кекса (сливочное масло, яйцо, молоко)",
+        "completed": true
+    },
+    {
+        "description": "Потренить",
+        "completed": true
+    },
+    {
+        "description": "Забрать заказы из пункта выдачи",
+        "completed": true
+    }
+]
